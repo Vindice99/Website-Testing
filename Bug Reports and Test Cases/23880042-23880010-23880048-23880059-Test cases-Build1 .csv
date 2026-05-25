@@ -1,0 +1,677 @@
+Summary,Issue Type,Description,Reporter,Assignee,Status,Labels
+[Home-TC001] Display list of articles,Test,"*Precondition:*
+At least 1 article in DB
+
+*Test steps:*
+Open Home page
+
+*Expected Result:*
+List of articles is displayed
+
+*Actual Result:*
+Expected Result
+
+*Tested Date:* 15-08-2025",23880042,23880042,Passed,Functional Home Build_1
+[Home-TC002] Max 3 articles per row,Test,"*Precondition:*
+At least 4 articles
+
+*Test steps:*
+Open Home, observe grid
+
+*Expected Result:*
+Each row has max 3 article cards
+
+*Actual Result:*
+List of articles is displayed
+
+*Tested Date:* 15-08-2026",23880059,23880059,Passed,Functional Home Build_1
+"[Home-TC003] Article card contains thumbnail, title, summary",Test,"*Precondition:*
+Article with full data exists
+
+*Test steps:*
+Open Home
+
+*Expected Result:*
+Each card has all 3 elements
+
+*Actual Result:*
+One article missing image
+
+*Bug ID:* HOME-B001
+
+*Tested Date:* 15-08-2027",23880042,23880042,Failed,Functional Home Build_1
+[Home-TC004] Show placeholder when thumbnail missing,Test,"*Precondition:*
+Article without image exists
+
+*Test steps:*
+Open Home
+
+*Expected Result:*
+Placeholder image shown, layout intact
+
+*Actual Result:*
+No alternate text or placeholder
+
+*Bug ID:* HOME-B002
+
+*Tested Date:* 15-08-2028",23880042,23880042,Failed,Functional Home Build_1
+[Home-TC005] Card layout readability,Test,"*Test steps:*
+Open Home
+
+*Expected Result:*
+Spacing and font size are readable; no text overflow, no HTML tag left in the open
+
+*Actual Result:*
+<p> HTML tag display
+
+*Bug ID:* HOME-B003
+
+*Tested Date:* 15-08-2029",23880010,23880010,Failed,GUI_Usability Home Build_1
+[Home-TC006] Responsive layout: 3/2/1 columns,Test,"*Test steps:*
+Resize browser
+
+*Expected Result:*
+Desktop: 3 columns, Tablet: 2, Mobile: 1 (per design)
+
+*Actual Result:*
+Spacing and font size are readable; no text overflow, no HTML tag left in the open
+
+*Tested Date:* 15-08-2030",23880048,23880048,Passed,GUI_Usability Home Build_1
+[Home-TC007] The words & images can be adjustment based on zoom in and zoom out button,Test,"*Test steps:*
+Steps:   1. Click on zoom in button  2. Click on zoom out button
+
+*Expected Result:*
+The words & images can be adjustment based on zoom in and zoom out button
+
+*Actual Result:*
+Desktop: 3 columns, Tablet: 2, Mobile: 1 (per design)
+
+*Tested Date:* 15-08-2031",23880048,23880048,Passed,GUI_Usability Home Build_1
+[Home-TC008] Keyboard navigation,Test,"*Test steps:*
+Tab through cards
+
+*Expected Result:*
+Logical tab order; visible focus ring
+
+*Actual Result:*
+The words & images can be adjustment based on zoom in and zoom out button
+
+*Tested Date:* 15-08-2032",23880048,23880048,Passed,GUI_Usability Home Build_1
+[Home-TC009] First load time,Test,"*Precondition:*
+Cache cleared
+
+*Test steps:*
+Steps:   1. Delete Cookie  2.Return to HomePage
+
+*Expected Result:*
+TTFB/DOMContentLoaded under target (<2s in LAN)
+
+*Actual Result:*
+Logical tab order; visible focus ring
+
+*Tested Date:* 15-08-2033",,0,Passed,Performance Home Build_1
+[Home-TC010] Page size,Test,"*Test steps:*
+Steps:   1. Press F12 2.Check Network in DevTools
+
+*Expected Result:*
+Total size within target; images optimized
+
+*Actual Result:*
+TTFB/DOMContentLoaded under target (<2s in LAN)
+
+*Tested Date:* 15-08-2034",23880010,23880010,Passed,Performance Home Build_1
+[Home-TC011] Verify that he website can handle the biggest access at the same time,Test,"*Precondition:*
+- The test environment should be set up with necessary resources.- 1000 valid user accounts should be created in the system.- Load testing tool: Jmeter
+
+*Test steps:*
+1. Set the test to start all 1000 login requests simultaneously.2. Monitor the server's response times, CPU usage, memory usage, and network traffic during the test.3. Record the time taken for all users to log in.
+
+*Expected Result:*
+- All 1000 users should be able to log in within 03 seconds.- The system should not crash or become unresponsive.- The login process should complete without errors or significant performance degradation.
+
+*Actual Result:*
+Total size within target; images optimized
+
+*Tested Date:* 15-08-2035",23880042,23880042,Passed,Performance Home Build_1
+[Home-TC012] Cross-browser rendering,Test,"*Test steps:*
+Open Home on Chrome/Firefox/Edge/Safari
+
+*Expected Result:*
+Layout consistent, no major console errors
+
+*Actual Result:*
+- All 1000 users should be able to log in within 03 seconds.- The system should not crash or become unresponsive.- The login process should complete without errors or significant performance degradation.
+
+*Tested Date:* 15-08-2036",23880059,23880059,Passed,Compatibility Home Build_1
+[Home-TC013] Mobile rendering,Test,"*Test steps:*
+Open on iOS/Android
+
+*Expected Result:*
+Layout correct, no row breaking
+
+*Actual Result:*
+Layout consistent, no major console errors
+
+*Tested Date:* 15-08-2037",23880042,23880042,Passed,Compatibility Home Build_1
+[Article Details - TC001] Navigate from Home to Details,Test,"*Precondition:*
+Article exists
+
+*Test steps:*
+Click article card
+
+*Expected Result:*
+Redirect to correct detail page
+
+*Actual Result:*
+Layout correct, no row breaking
+
+*Tested Date:* 15-08-2038",23880048,23880048,Passed,Functional Article_Details Build_1
+[Article Details - TC002] Show featured image in Article Details,Test,"*Test steps:*
+Click article card
+
+*Expected Result:*
+Image displayed in correct ratio; alt text present
+
+*Actual Result:*
+Missing image in the article ""Our mission""
+
+*Bug ID:* AT-B001
+
+*Tested Date:* 15-08-2039",23880048,23880048,Failed,Functional Article_Details Build_1
+[Article Details - TC003] Show full content,Test,"*Test steps:*
+Click article card
+
+*Expected Result:*
+Content displayed completely, basic formatting preserved
+
+*Actual Result:*
+Image displayed in correct ratio; alt text present
+
+*Tested Date:* 15-08-2040",23880048,23880048,Passed,Functional Article_Details Build_1
+[Article Details - TC004] Show Article Title,Test,"*Test steps:*
+Click article card
+
+*Expected Result:*
+Title Displayed
+
+*Actual Result:*
+Content displayed completely, basic formatting preserved
+
+*Tested Date:* 15-08-2041",23880010,23880010,Passed,Functional Article_Details Build_1
+[Article Details - TC005] Display comment list,Test,"*Precondition:*
+Article has ≥1 comment
+
+*Test steps:*
+Click article card
+
+*Expected Result:*
+List of comments (content + timestamp) shown
+
+*Actual Result:*
+Title Displayed
+
+*Tested Date:* 15-08-2042",23880010,23880010,Passed,Functional Article_Details Build_1
+[Article Details - TC006] Verify that users can go to the home page when clicking Home button on the navigation bar,Test,"*Test steps:*
+1. Open URL 2. Go to Home page 3. Click on an Article4. On the navigation bar, click on ""Home"" button5. Observe the page
+
+*Expected Result:*
+Users can go to the home page when clicking Home button on the navigation bar
+
+*Actual Result:*
+List of comments (content + timestamp) shown
+
+*Tested Date:* 15-08-2043",23880042,23880042,Passed,Compatibility Article_Details Build_1
+[Article Details - TC007] Readability for long content,Test,"*Test steps:*
+Scroll page
+
+*Expected Result:*
+Proper line-height/width; back-to-top anchor available
+
+*Actual Result:*
+Users can go to the home page when clicking Home button on the navigation bar
+
+*Tested Date:* 15-08-2044",23880042,23880042,Passed,GUI_Usability Article_Details Build_1
+[Article Details - TC008] Comment timestamp format,Test,"*Test steps:*
+Observe timestamps
+
+*Expected Result:*
+Correct format (e.g., DD/MM/YYYY, h:mm:ss AM/PM)
+
+*Actual Result:*
+Incorrect date format(MM/DD/YYYY)
+
+*Bug ID:* AT-B002
+
+*Tested Date:* 15-08-2045",23880010,23880010,Failed,GUI_Usability Article_Details Build_1
+[Article Details - TC009] Verify that the article can not be delete,Test,"*Test steps:*
+Test whether the user can delete the source code on console or browser
+
+*Expected Result:*
+The user can not do it
+
+*Actual Result:*
+Correct format (e.g., DD/MM/YYYY, h:mm:ss AM/PM)
+
+*Tested Date:* 15-08-2046",23880059,23880059,Passed,Security Article_Details Build_1
+[Comment Pagination-TC001] Limit 3 comments per page,Test,"*Precondition:*
+≥4 comments exist
+
+*Test steps:*
+Click article card
+
+*Expected Result:*
+Only 3 comments rendered
+
+*Actual Result:*
+The user can not do it
+
+*Tested Date:* 15-08-2047",23880059,23880059,Passed,Functional Comment_Pagination Build_1
+[Comment Pagination-TC002] Verify next/previous of comment pagination,Test,"*Precondition:*
+≥4 comments exist
+
+*Test steps:*
+""1. Click on foward2. Click on step back""
+
+*Expected Result:*
+1. The button can work properly based on foward: Can foward to next page of comment.No duplicate2. The button can work properly based on step back button: Can step back to previous page of comment.No duplicate
+
+*Actual Result:*
+When clicking the Next button, the system returns the current page concatenated with 1
+
+*Bug ID:* PG-B001
+
+*Tested Date:* 15-08-2048",23880010,23880010,Failed,Functional Comment_Pagination Build_1
+[Comment Pagination-TC003] Verify Button Pagination of comment,Test,"*Precondition:*
+≥4 comments exist
+
+*Test steps:*
+1. Click article card2. Click on the comment's page number that you want to view
+
+*Expected Result:*
+Display the comment(s) on that specific page with out error or duplicate
+
+*Actual Result:*
+When clicking on the page number button 2  in article """"Web mobile"""" it jump to page section 7-8-9
+
+*Bug ID:* PG-B002
+
+*Tested Date:* 15-08-2049",23880010,23880010,Failed,Functional Comment_Pagination Build_1
+[Comment Pagination-TC004] Maintain URL state,Test,"*Precondition:*
+Supports ?page=
+
+*Test steps:*
+1. Click article card2. Click on the comment's page number that you want to view3. Observed the URL string
+
+*Expected Result:*
+URL reflects current page; reload keeps same view
+
+*Actual Result:*
+Display the comment(s) on that specific page with out error or duplicate
+
+*Tested Date:* 15-08-2050",23880048,23880048,Passed,Functional Comment_Pagination Build_1
+[Comment Pagination-TC005] Verify that the GUI of Details Article which has only 01 page of Comment,Test,"*Test steps:*
+1. Go to Home page2. Click on any Article has only 01 page of Comment
+
+*Expected Result:*
+- The GUI of Details Article displays: + Image+ Detail Description+ Comment: Display all comments+ Paging Control: Display 01 page
+
+*Actual Result:*
+URL reflects current page; reload keeps same view
+
+*Tested Date:* 15-08-2051",23880042,23880042,Passed,GUI_Usability Comment_Pagination Build_1
+[Comment Pagination-TC006] Verify that the GUI of Details Article which has more than 01 page of Comment,Test,"*Test steps:*
+1. Go to Home page2. Click on any Article has more than 01 page of Comment
+
+*Expected Result:*
+- The GUI of Details Article displays: + Image+ Detail Description+ Comment: Display all 03 comments per page+ Paging Control: Display total pages+The current page '1' is bold and unable to click.
+
+*Actual Result:*
+he current page  is not bold. Comment in pagination display wrong with current page param
+
+*Bug ID:* PG-B003
+
+*Tested Date:* 15-08-2052",23880010,23880010,Failed,GUI_Usability Comment_Pagination Build_1
+[Comment Pagination-TC007] Fast page change,Test,"*Test steps:*
+Switch pages 5 times
+
+*Expected Result:*
+Each load <500ms
+
+*Actual Result:*
+- The GUI of Details Article displays: + Image+ Detail Description+ Comment: Display all 03 comments per page+ Paging Control: Display total pages+The current page '1' is bold and unable to click.
+
+*Tested Date:* 15-08-2053",23880010,23880010,Passed,Performance Comment_Pagination Build_1
+[Comment Pagination-TC008] Mobile pagination usability,Test,"*Test steps:*
+Use pagination on mobile
+
+*Expected Result:*
+Touch areas large enough; layout stable
+
+*Actual Result:*
+Each load <500ms
+
+*Tested Date:* 15-08-2054",23880059,23880059,Passed,Compatibility Comment_Pagination Build_1
+[Comment Pagination-TC009] Comment display after the 6th page,Test,"*Precondition:*
+Article already has 5 pages of comment
+
+*Test steps:*
+1. Go to Home page2. Click on any Article has 05 page of Comment
+
+*Expected Result:*
+Page number 7 will display
+
+*Actual Result:*
+The number on pagination displays not in correct order
+
+*Bug ID:* PG-B005
+
+*Tested Date:* 15-08-2055",23880042,23880042,Failed,Functional Comment_Pagination Build_1
+[Comment Pagination-TC010] Comment page display correctly,Test,"*Precondition:*
+Article already has more than 1 pages of comment
+
+*Test steps:*
+1. Go to Home page2. Click on Article Design Research
+
+*Expected Result:*
+Display page 1 - 2 -3 when clicking page number 2
+
+*Actual Result:*
+Jump to page 5 6 7
+
+*Bug ID:* PG-B004
+
+*Tested Date:* 15-08-2056",23880048,23880048,Failed,Functional Comment_Pagination Build_1
+[Comment Pagination-TC011] Return to page number 1 2 3,Test,"*Precondition:*
+Article already has more than 1 pages of comment
+
+*Test steps:*
+1. Go to Home page2. Click on Article Ourmission Research
+
+*Expected Result:*
+Press button prev in page number 4 to return to page number 3
+
+*Actual Result:*
+Page jump to section 4-5-6 and cant return to section 1-2-3
+
+*Bug ID:* PG-B006
+
+*Tested Date:* 15-08-2057",23880059,23880059,Failed,Functional Comment_Pagination Build_1
+[Add Comment-TC001] Display “Add a new comment” form,Test,"*Test steps:*
+Click article card
+
+*Expected Result:*
+Form with textarea + Submit button
+
+*Actual Result:*
+Page number 7 will display
+
+*Tested Date:* 15-08-2058",23880010,23880010,Passed,Functional Add_Comment Build_1
+[Add Comment-TC002] Verify the max length of Comment field,Test,"*Test steps:*
+""1. Go to Home page2. Click on any Article 3. Input the content""
+
+*Expected Result:*
+""The max length of Comment field is displayed correctly: 250 chars""
+
+*Actual Result:*
+submit successfullywhen type over 250 chars can submit comment
+
+*Bug ID:* AC-B002
+
+*Tested Date:* 15-08-2059",23880042,23880042,Failed,Functional Add_Comment Build_1
+[Add Comment-TC003] Verify Button Insert comment,Test,"*Test steps:*
+1. Write a Comment2. Click on Insert comment button
+
+*Expected Result:*
+1. Can add new comment for specific article that the user is using
+
+*Actual Result:*
+""The max length of Comment field is displayed correctly: 250 chars""
+
+*Tested Date:* 15-08-2060",23880010,23880010,Passed,Functional Add_Comment Build_1
+[Add Comment-TC004] Add valid comment,Test,"*Test steps:*
+1. Write a Comment2. Click on Insert comment button
+
+*Expected Result:*
+Comment appears in correct order
+
+*Actual Result:*
+1. Can add new comment for specific article that the user is using
+
+*Tested Date:* 15-08-2061",23880048,23880048,Passed,Functional Add_Comment Build_1
+[Add Comment-TC005] Prevent empty comment,Test,"*Test steps:*
+1.Leave blank,2. submit
+
+*Expected Result:*
+Show friendly error, no request sent
+
+*Actual Result:*
+Empty comment allowed
+
+*Bug ID:* AC-B001
+
+*Tested Date:* 15-08-2062",23880042,23880042,Failed,Functional Add_Comment Build_1
+[Add Comment-TC006] Verify that users are able to copy and paste a text in the comment box,Test,"*Precondition:*
+Lorem ipsum text was copied
+
+*Test steps:*
+""1. Open URL2. Go to Home page3. Click on an Article4. Paste the text in the comment box5. Click on """"Post"""" button below the comment box6. Observe the Comments page""
+
+*Expected Result:*
+Users are able to copy and paste a text in the comment box
+
+*Actual Result:*
+Show friendly error, no request sent
+
+*Tested Date:* 15-08-2063",23880042,23880042,Passed,Functional Add_Comment Build_1
+[Add Comment-TC007] Verify that users are unable to add an image in comment box,Test,"*Precondition:*
+An image was copied
+
+*Test steps:*
+""1. Open URL2. Go to Home page3. Click on an Article4. Paste the image in the comment box5. Observe the Comments box""
+
+*Expected Result:*
+Users are unable to add an image in comment box
+
+*Actual Result:*
+Users are able to copy and paste a text in the comment box
+
+*Tested Date:* 15-08-2064",23880048,23880048,Passed,Functional Add_Comment Build_1
+[Add Comment-TC008] Verify that the comment has not yet posted will disappear when users reload the page,Test,"*Precondition:*
+Typing a Comment but not Submit yet
+
+*Test steps:*
+""1. Open URL2. Go to Home page3. Click on an Article3. Add a new valid comment4. Reload the page5. Observe the page reloaded""
+
+*Test Data:*
+Lorem Ipsume
+
+*Expected Result:*
+The comment has not yet posted will disappear when users reload the page
+
+*Actual Result:*
+Users are unable to add an image in comment box
+
+*Tested Date:* 15-08-2065",23880048,23880048,Passed,Functional Add_Comment Build_1
+[Add Comment-TC009] Correct timestamp for comment,Test,"*Test steps:*
+1. Go to HomePage2. Click on any Article3. Input any data at comment text box4. Click on Post Button
+
+*Test Data:*
+Lorem Ipsume
+
+*Expected Result:*
+System displays correct time next to the new comment
+
+*Actual Result:*
+System displays incorrect time next to the new comment
+
+*Bug ID:* AC-B005
+
+*Tested Date:* 15-08-2066",23880042,23880042,Failed,Functional Add_Comment Build_1
+[Add Comment-TC010] Prevent HTML injection,Test,"*Test steps:*
+Enter ""<p>HTML injection </p>"" tag in comment box
+
+*Test Data:*
+<p>HTML injection </p>
+
+*Expected Result:*
+Escaped content, no HTML tag inserted
+
+*Actual Result:*
+Allow HTML tag
+
+*Bug ID:* AC-B006
+
+*Tested Date:* 15-08-2067",23880059,23880059,Failed,Security Add_Comment Build_1
+[Add Comment-TC011] Prevent XSS injection,Test,"*Test steps:*
+Enter <script>alert(1)</script>
+
+*Expected Result:*
+Escaped content, no script execution
+
+*Actual Result:*
+Allow Script
+
+*Bug ID:* AC-B003
+
+*Tested Date:* 15-08-2068",23880059,23880059,Failed,Security Add_Comment Build_1
+[Add Comment-TC012] Verify that comments display from latest to oldest on the comments page,Test,"*Precondition:*
+Article page has at least 2 comment
+
+*Test steps:*
+""1. Open URL2. Go to Home page3. Click on an Article4. Observe the position of comments on the Comments page""
+
+*Expected Result:*
+Comments should display from latest to oldest on each comment page
+
+*Actual Result:*
+Comments display from oldest to latest on each comment page
+
+*Bug ID:* AC-B004
+
+*Tested Date:* 15-08-2069",23880048,23880048,Failed,GUI_Usability Add_Comment Build_1
+[Add Comment-TC013] Submit button state,Test,"*Test steps:*
+Press Submit button without typing comment
+
+*Expected Result:*
+Disabled when empty; loading state when sending
+
+*Actual Result:*
+Don't disable the comment
+
+*Bug ID:* AC-B001
+
+*Tested Date:* 15-08-2070",23880042,23880042,Failed,GUI_Usability Add_Comment Build_1
+[Add Comment-TC014] Verify that the reponse time when users post a comment should be from 0.1-1 second,Test,"*Precondition:*
+Typing a Comment but not Submit yet
+
+*Test steps:*
+1. Click on ""Post"" button2. Observe the response time when the comment posted on the page
+
+*Expected Result:*
+Response time should be from 0.1 - 1 second
+
+*Actual Result:*
+Disabled when empty; loading state when sending
+
+*Tested Date:* 15-08-2071",23880059,23880059,Passed,Performance Add_Comment Build_1
+[Delete Comment-TC001] Show delete button for each comment,Test,"*Precondition:*
+≥1 comment exists
+
+*Test steps:*
+Click article card
+
+*Expected Result:*
+Delete icon visible for each comment
+
+*Actual Result:*
+Response time should be from 0.1 - 1 second
+
+*Tested Date:* 15-08-2072",23880010,23880010,Passed,GUI_Usability Delete_Comment Build_1
+[Delete Comment-TC002] Confirm before delete,Test,"*Precondition:*
+≥1 comment exists
+
+*Test steps:*
+Click delete button on the comment
+
+*Expected Result:*
+""- A message “Delete comment?” is displayed- Yes and No button: enabled""
+
+*Actual Result:*
+Delete icon visible for each comment
+
+*Tested Date:* 15-08-2073",23880042,23880042,Passed,Functional Delete_Comment Build_1
+[Delete Comment-TC003] Successful delete,Test,"*Precondition:*
+≥1 comment exists
+
+*Test steps:*
+1.Click delete button on the comment2. Confirm yes
+
+*Expected Result:*
+Comment removed; pagination updates correctly
+
+*Actual Result:*
+""- A message “Delete comment?” is displayed- Yes and No button: enabled""
+
+*Tested Date:* 15-08-2074",23880042,23880042,Passed,Functional Delete_Comment Build_1
+[Delete Comment-TC004] Cancel delete,Test,"*Precondition:*
+≥1 comment exists
+
+*Test steps:*
+1.Click delete button on the comment2. Confirm No
+
+*Expected Result:*
+Comment remains
+
+*Actual Result:*
+Comment delete
+
+*Bug ID:* DC-B001
+
+*Tested Date:* 15-08-2075",23880048,23880048,Failed,Functional Delete_Comment Build_1
+[Delete Comment-TC005] Delete comment on middle page,Test,"*Precondition:*
+≥2 pages
+
+*Test steps:*
+Delete comment on page 2
+
+*Expected Result:*
+Pagination adjusts, no empty page if possible
+
+*Actual Result:*
+Page be directed to page number 1
+
+*Bug ID:* DC-B003
+
+*Tested Date:* 15-08-2076",23880059,23880059,Failed,Functional Delete_Comment Build_1
+[Delete Comment-TC006] Verify that users are unable to delete comments when reloading the page without confirming to delete it,Test,"*Test steps:*
+1.Click delete button on the comment2. Refresh the page
+
+*Expected Result:*
+Comment do not disappear when users reload the page without confirming to delete it
+
+*Actual Result:*
+Comment delete
+
+*Bug ID:* DC-B002
+
+*Tested Date:* 15-08-2077",23880059,23880059,Failed,Functional Delete_Comment Build_1
+[Delete Comment-TC007] Delete speed,Test,"*Test steps:*
+Delete a comments
+
+*Expected Result:*
+Response <1s
+
+*Actual Result:*
+Comment do not disappear when users reload the page without confirming to delete it
+
+*Tested Date:* 15-08-2078",23880010,23880010,Passed,Performance Delete_Comment Build_1
+[Delete Comment-TC008] Delete on mobile,Test,"*Test steps:*
+Tap delete
+
+*Expected Result:*
+Easy to tap; no mis-clicks
+
+*Actual Result:*
+Response <1s
+
+*Tested Date:* 15-08-2079",23880042,23880042,Passed,Compatibility Delete_Comment Build_1

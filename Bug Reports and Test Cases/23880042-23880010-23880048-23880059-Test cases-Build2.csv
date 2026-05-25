@@ -1,0 +1,316 @@
+Summary,Issue Type,Description,Reporter,Assignee,Status,Labels
+[Registerd-TC001] Blank username,Test,"*Test steps:*
+1.Enter Password 2. Click ""Ok"" button
+
+*Test Data:*
+Username: """", Password: ""Abcd2025""
+
+*Expected Result:*
+Can't register the User
+
+*Actual Result:*
+Can't register the User
+
+*Tested Date:* 16-Thg10-2025",23880042,23880042,Passed,Functional Register Build_2
+[Registerd-TC002] Check Register fail with blank Password,Test,"*Test steps:*
+1. Enter User Name 2. Click ""Ok"" button
+
+*Test Data:*
+User Name : ""abcd"", Password: """"
+
+*Expected Result:*
+Can't register the User
+
+*Actual Result:*
+Can't register the User
+
+*Tested Date:* 16-Thg10-2025",23880059,23880059,Passed,Functional Register Build_2
+[Registerd-TC003] Password does not contain number,Test,"*Test steps:*
+1. Enter User Name 2.Enter Password 3. Click ""Ok"" button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Abcdefgh""
+
+*Expected Result:*
+Can't register the User
+
+*Actual Result:*
+Can't register the User
+
+*Tested Date:* 16-Thg10-2025",23880010,23880010,Passed,Functional Register Build_2
+[Registerd-TC004] Password does not contain lower case letter,Test,"*Test steps:*
+1. Enter User Name 2.Enter Password 3. Click ""Ok"" button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""ABCD1897""
+
+*Expected Result:*
+Can't register the User
+
+*Actual Result:*
+Can't register the User
+
+*Tested Date:* 16-Thg10-2025",23880048,23880048,Passed,Functional Register Build_2
+[Registerd-TC005] Password does not contain upper case letter,Test,"*Test steps:*
+1. Enter User Name 2.Enter Password 3. Click ""Ok"" button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""abcd1897""
+
+*Expected Result:*
+Can't register the User
+
+*Actual Result:*
+Can't register the User
+
+*Tested Date:* 16-Thg10-2025",23880042,23880042,Passed,Functional Register Build_2
+[Registerd-TC006] Password does not have the requirement length,Test,"*Test steps:*
+1. Enter User Name 2.Enter Password 3. Click ""Ok"" button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""abC1897""
+
+*Expected Result:*
+Can't register the User
+
+*Actual Result:*
+Can't register the User
+
+*Tested Date:* 16-Thg10-2025",23880059,23880059,Passed,Functional Register Build_2
+[Registerd-TC007] Hashed Password in the Database,Test,"*Test steps:*
+1. Enter User Name 2.Enter Password 3. Click ""Ok"" button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""
+
+*Expected Result:*
+User registerd
+
+*Actual Result:*
+User registerd with hashed password in database
+
+*Tested Date:* 16-Thg10-2025",23880010,23880010,Passed,Security Register Build_2
+[Registerd-TC008] Register a User with an already username in the database,Test,"*Test steps:*
+1. Enter User Name 2.Enter Password 3. Click ""Ok"" button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Testing123@""
+
+*Expected Result:*
+User registerd
+
+*Actual Result:*
+Can't register the User and the server crash
+
+*Bug ID:* B003
+
+*Tested Date:* 16-Thg10-2025",23880048,23880048,Failed,Functional Register Build_2
+[Login-TC001] Blank username,Test,"*Test steps:*
+1. Enter User Name 2.Enter Password 3. Click ""Ok"" button
+
+*Test Data:*
+Username: """", Password: ""Anta8799@""
+
+*Expected Result:*
+User Can't login
+
+*Actual Result:*
+User denied logging in
+
+*Tested Date:* 16-Thg10-2025",23880042,23880042,Passed,Functional Login Build_2
+[Login-TC002] Check Login fail with blank Password,Test,"*Test steps:*
+1. Enter User Name 2.Enter Password 3. Click ""Ok"" button
+
+*Test Data:*
+Username: ""Abcd"", Password: """"
+
+*Expected Result:*
+User Can't login
+
+*Actual Result:*
+User denied logging in
+
+*Tested Date:* 16-Thg10-2025",23880059,23880059,Passed,Functional Login Build_2
+[Login-TC003] Error message shows correctly,Test,"*Test steps:*
+1. Enter UserName2.Enter Wrong Password3. Click ""Ok"" button4. Enter Wrong Username5.Enter Password6. Click ""Ok"" button
+
+*Test Data:*
+Username: """", Password: ""Anta8799@""""Username: """"Abcd"""", Password: """"""""
+
+*Expected Result:*
+Error message display for each type of error correctly
+
+*Actual Result:*
+Error message display for each type of error correctly
+
+*Tested Date:* 16-Thg10-2025",23880010,23880010,Passed,GUI_Usability Login Build_2
+"[Login-TC004] ""Remember me"" button works",Test,"*Test steps:*
+1. Enter User Name2.Enter Password3.Tick the """"Remember me"" button4. Click ""Ok"" button5. Click logout button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""
+
+*Expected Result:*
+The username and password are remembered next time the user wants to login
+
+*Actual Result:*
+Username and Password are filled ahead
+
+*Tested Date:* 16-Thg10-2025",23880048,23880048,Passed,Functional Login Build_2
+"[Login-TC005] Uncheck ""Remember me button",Test,"*Test steps:*
+1. Enter User Name2.Enter Password3.Don't tick (or untick) the """"Remember me"" button4. Click ""Ok"" button5. Click logout button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""
+
+*Expected Result:*
+The username and password are not remembered next time the user wants to login
+
+*Actual Result:*
+Username and Password are filled ahead
+
+*Bug ID:* B002
+
+*Tested Date:* 16-Thg10-2025",23880042,23880042,Failed,Functional Login Build_2
+[Login-TC006] Acess User Profile page,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Click in the username profile button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""
+
+*Expected Result:*
+User profile page loaded
+
+*Actual Result:*
+User profile page is not finished (under construction)
+
+*Bug ID:* B001
+
+*Tested Date:* 16-Thg10-2025",23880059,23880059,Failed,Functional Login Build_2
+[Login-TC007] Password leaking,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Open dev tool5.Check the cookie section
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""
+
+*Expected Result:*
+Cookie is normal
+
+*Actual Result:*
+Password is saved as plain test in the cookie
+
+*Bug ID:* B004
+
+*Tested Date:* 16-Thg10-2025",23880010,23880010,Failed,Security Login Build_2
+[Logout-TC001] Logout button works correctly,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Click logout button
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""
+
+*Expected Result:*
+Logout from the website
+
+*Actual Result:*
+Return to the logout state
+
+*Tested Date:* 16-Thg10-2025",23880048,23880048,Passed,Functional Logout Build_2
+[Authorization-TC001] Only logged-in users are able to comment on a post,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Click on an article5. Post a comment
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""Comment: ""This is a comment from a User""
+
+*Expected Result:*
+Comment is displayed in the post
+
+*Actual Result:*
+User can see the comment display in the post
+
+*Tested Date:* 16-Thg10-2025",23880042,23880042,Passed,Functional Authorization Build_2
+[Authorization-TC002] Only Admin can delete a comment,Test,"*Test steps:*
+1. Enter Admin User Name2.Enter Admin Password3. Click ""Ok"" button4. Click on an article5. Delete a comment
+
+*Test Data:*
+User Name : ""Admin"", Password: ""Admin@123""
+
+*Expected Result:*
+Comment is delete from the post
+
+*Actual Result:*
+User can see the comment disappear from the post
+
+*Tested Date:* 16-Thg10-2025",23880059,23880059,Passed,Functional Authorization Build_2
+[Authorization-TC003] Username displayed next to the comment,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Click on an article5. Post a comment
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""Comment: ""This is a comment from a User""
+
+*Expected Result:*
+Comment is displayed in the post with timestamp and username right next to it
+
+*Actual Result:*
+Comment is displayed in the post with timestamp and username right next to it
+
+*Tested Date:* 16-Thg10-2025",23880010,23880010,Passed,GUI_Usability Authorization Build_2
+[Compagi-TC001] Modifying the pagination page number,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Click on an article5. Change the URL of an article
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""URL:""http://localhost:3000/articles/2?page=abc""
+
+*Expected Result:*
+Display error
+
+*Actual Result:*
+Page number return to number 1
+
+*Bug ID:* B005
+
+*Tested Date:* 16-Thg10-2025",23880048,23880048,Failed,Functional Comment_Pagination Build_2
+[ArticleDetail-TC001] Check for XSS Injection Vulnerability,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Click on an article5. type in ""/articles/1?error=<script>alert('XSS')</script>"" in the URL
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""URL:""localhost:3000/articles/1?error=<script>alert('XSS')</script>""
+
+*Expected Result:*
+Can't not XSS injection
+
+*Actual Result:*
+User be redirected to another potentially harmful site
+
+*Bug ID:* B006
+
+*Tested Date:* 16-Thg10-2025",23880042,23880042,Failed,Security Article_Details Build_2
+[ArticleDetail-TC002] Validate when articleId = 0 or negative,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Click on an article5. Change the url to ""localhost:3000/articles/0?""
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""URL:""localhost:3000/articles/0?""
+
+*Expected Result:*
+Show error or warning
+
+*Actual Result:*
+Site doesn't show any error
+
+*Bug ID:* B007
+
+*Tested Date:* 16-Thg10-2025",23880059,23880059,Failed,Functional Article_Details Build_2
+[AddComment-TC001] Posting a white-space only comment,Test,"*Test steps:*
+1. Enter User Name2.Enter Password3. Click ""Ok"" button4. Click on an article5. Add white space by pressing spacebar in the comment
+
+*Test Data:*
+User Name : ""abcd"", Password: ""Anta8799@""Comment: ""       ""
+
+*Expected Result:*
+User can't post a comment
+
+*Actual Result:*
+Comment accpeted but the page refresh itself
+
+*Bug ID:* B008
+
+*Tested Date:* 16-Thg10-2025",23880010,23880010,Failed,Functional Add_Comment Build_2
